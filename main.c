@@ -40,8 +40,8 @@ static int	thread_init(t_simulation *simulation)
 
 int	main(int argc, char **argv)
 {
-	t_config config;
-	t_simulation simulation;
+	t_config		config;
+	t_simulation	simulation;
 
 	if (parser(argc, argv, &config) == 0)
 		return (1);
